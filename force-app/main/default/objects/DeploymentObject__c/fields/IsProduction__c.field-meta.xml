@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField>
+    <fullName>IsProduction__c</fullName>
+    <type>Checkbox</type>
+    <inlineHelpText>Indicates whether this environment is used for production</inlineHelpText>
+    <defaultValue>false</defaultValue>
+    <description>Indicates whether the environment is a production environment</description>
+    <label>Is Production</label>
+    <securityClassification>Public</securityClassification>
+</CustomField>

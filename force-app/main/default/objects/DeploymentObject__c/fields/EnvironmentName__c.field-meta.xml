@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField>
+    <fullName>EnvironmentName__c</fullName>
+    <type>Text</type>
+    <length>100</length>
+    <inlineHelpText>Name of the Salesforce environment</inlineHelpText>
+    <required>false</required>
+    <unique>false</unique>
+    <externalId>false</externalId>
+    <description>Environment name used to identify the deployment environment</description>
+    <label>Environment Name</label>
+    <securityClassification>Public</securityClassification>
+</CustomField>
